@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Galeri Gezgini — Arkas Sanat</title>
+<meta name="description" content="Arkas Sanat Merkezi'ni temsil eden, yukarıdan bakışlı 2D müze gezme oyunu. Gerçek Arkas Koleksiyonu eserlerini incele.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Spectral:wght@300;400;600&family=Archivo:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#15120E;overflow:hidden}
+  #game{width:100vw;height:100vh}
+  /* Tipografi yüklenirken kısa bir karşılama; canvas devralınca gizlenir */
+  #boot{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+        color:#D9B25A;font-family:"Fraunces",Georgia,serif;font-size:22px;letter-spacing:.04em;
+        background:#15120E;z-index:5;transition:opacity .5s}
+  #boot.hide{opacity:0;pointer-events:none}
+  * { -webkit-tap-highlight-color: transparent; }
+  canvas{display:block}
+</style>
+</head>
+<body>
+<div id="game"></div>
+<div id="boot">Galeri Gezgini…</div>
+
+<!-- Phaser 3 (sabit sürüm, CDN'den) -->
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+<script src="src/strings.js"></script>
+<script src="src/data.js"></script>
+<script src="src/scenes/BootScene.js"></script>
+<script src="src/scenes/TitleScene.js"></script>
+<script src="src/scenes/GalleryScene.js"></script>
+<script src="src/scenes/EndScene.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
